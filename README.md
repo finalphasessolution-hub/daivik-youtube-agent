@@ -3,25 +3,25 @@
 Mere channel @daiviksainikalwan ke liye YouTube Agent.
 https://youtube.com/@daiviksainikalwan
 
-11 skills jo script, title, thumbnail, plan aur viral topic mein madad karti hain.
+12 skills jo script, title, thumbnail, plan, viral topic aur live mein madad karti hain.
 Free, no signup, no API key, nothing to connect.
 
-Video main khud upload karta hu. Ye sirf script aur plan banata hai.
-GitHub se YouTube connect nahi hota.
+Video aur live main khud karta hu. Ye sirf script aur plan banata hai.
+【entity-GitHub¦canonical_name=GitHub】 se YouTube connect nahi hota.
+
+## Meri Repo
+
+https://github.com/finalphasessolution-hub/daivik-youtube-agent
 
 ## Install - Phone Se
 
-Claude app mein is repo ka link paste karo, phir likho:
+Claude app mein ye paste karo:
+https://github.com/finalphasessolution-hub/daivik-youtube-agent
 
 Install this skill, then confirm /yt-script works.
 Mera channel hai https://youtube.com/@daiviksainikalwan
 Language Hinglish, Punjabi-Hindi mix rakho.
 voice.md file ko follow karo.
-
-## Install - PC Se
-
-Is repo ko clone karo, phir skills folder ke andar wale yt-* folder
-apne Claude skills folder mein copy karo.
 
 ## Meri Voice
 
@@ -34,9 +34,9 @@ apne Claude skills folder mein copy karo.
 
 ## Mera Topic
 
-Daivik ki daily / bachon wali family video. Shorts pehle, phir long video.
+Daivik ki daily / bachon wali family video. Shorts pehle, phir long video, phir live.
 
-## 11 Skills
+## 12 Skills
 
 | Command | Kya karta hai |
 | --- | --- |
@@ -51,18 +51,21 @@ Daivik ki daily / bachon wali family video. Shorts pehle, phir long video.
 | /yt-seo | Description + tags |
 | /yt-chapters | Video ke chapters |
 | /yt-audit | Channel ki 1 sabse badi galti |
+| /yt-live | Live ka title, plan aur checklist |
 
 ## Mera Phone Workflow
 
 1. Script + title lo
 2. Phone khada pakad ke vertical video banao
 3. YouTube app se khud upload karo
-4. Password / OTP kisi ko mat do
+4. Live mein bada aadmi hamesha saath rakho
+5. Password / OTP kisi ko mat do
 
 ## Owner
 
 - GitHub: finalphasessolution-hub
 - Channel: https://youtube.com/@daiviksainikalwan
+- Repo: https://github.com/finalphasessolution-hub/daivik-youtube-agent
 
 ## Licence
 
