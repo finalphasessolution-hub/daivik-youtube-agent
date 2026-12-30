@@ -1,21 +1,17 @@
 # Daivik YouTube Agent
 
-Mere channel [@daiviksainikalwan](https://youtube.com/@daiviksainikalwan) ke liye YouTube Agent.
+Mere channel @daiviksainikalwan ke liye YouTube Agent.
+https://youtube.com/@daiviksainikalwan
+
 11 skills jo script, title, thumbnail, plan aur viral topic mein madad karti hain.
 Free, no signup, no API key, nothing to connect.
 
 Video main khud upload karta hu. Ye sirf script aur plan banata hai.
-【entity-GitHub¦canonical_name=GitHub】 se YouTube connect nahi hota.
-
-## Meri Repo
-
-https://github.com/finalphasessolution-hub/daivik-youtube-agent
+GitHub se YouTube connect nahi hota.
 
 ## Install - Phone Se
 
-Claude app mein ye paste karo:
-
-https://github.com/finalphasessolution-hub/daivik-youtube-agent
+Claude app mein is repo ka link paste karo, phir likho:
 
 Install this skill, then confirm /yt-script works.
 Mera channel hai https://youtube.com/@daiviksainikalwan
@@ -24,8 +20,8 @@ voice.md file ko follow karo.
 
 ## Install - PC Se
 
-git clone https://github.com/finalphasessolution-hub/daivik-youtube-agent.git
-cp -r daivik-youtube-agent/skills/yt-* ~/.claude/skills/
+Is repo ko clone karo, phir skills folder ke andar wale yt-* folder
+apne Claude skills folder mein copy karo.
 
 ## Meri Voice
 
@@ -49,7 +45,7 @@ Daivik ki daily / bachon wali family video. Shorts pehle, phir long video.
 | /yt-edit | Video mein kahan cut karna hai |
 | /yt-comment | Comments ke jawab meri voice mein |
 | /yt-plan | Hafte ka plan |
-| /yt-viral | Bachon wali video mein kya viral ja raha hai |
+| /yt-viral | Bachon wali video ke naye ideas |
 | /yt-retention | Log video kahan chhodte hain |
 | /yt-shorts | Long video se Shorts nikalo |
 | /yt-seo | Description + tags |
@@ -67,7 +63,6 @@ Daivik ki daily / bachon wali family video. Shorts pehle, phir long video.
 
 - GitHub: finalphasessolution-hub
 - Channel: https://youtube.com/@daiviksainikalwan
-- Repo: https://github.com/finalphasessolution-hub/daivik-youtube-agent
 
 ## Licence
 
